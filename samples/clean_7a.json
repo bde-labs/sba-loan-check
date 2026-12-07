@@ -1,0 +1,46 @@
+{
+  "program": "7a",
+  "fiscal_year": "FY2027",
+  "approval_date": "2026-10-15",
+  "application_received_date": "2026-10-01",
+  "naics": "722511",
+  "rural": false,
+  "veteran_express": false,
+  "months_in_operation": 60,
+  "limited_special_purpose": false,
+  "loans": [
+    {
+      "id": "L1",
+      "gross_amount": "150000",
+      "maturity_months": 120,
+      "approval_date": "2026-10-15",
+      "guaranty_pct": "85",
+      "rate_type": "variable",
+      "spread_over_base": "6.0",
+      "stated_upfront_fee": "2550.00"
+    },
+    {
+      "id": "L2",
+      "gross_amount": "60000",
+      "maturity_months": 12,
+      "approval_date": "2026-10-20",
+      "guaranty_pct": "85",
+      "rate_type": "fixed",
+      "spread_over_base": "0",
+      "stated_upfront_fee": "127.50"
+    }
+  ],
+  "project": null,
+  "settings": {
+    "gross_round": "next_thousand",
+    "waiver_short_term": true,
+    "refi_no_expansion_waiver": "all_three",
+    "food_supply_prefixes": [
+      "111",
+      "112",
+      "4244",
+      "4245",
+      "445"
+    ]
+  }
+}

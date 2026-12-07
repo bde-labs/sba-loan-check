@@ -1,0 +1,37 @@
+{
+  "program": "504",
+  "fiscal_year": "FY2027",
+  "approval_date": "2026-10-15",
+  "application_received_date": "2026-10-01",
+  "naics": "722511",
+  "rural": false,
+  "veteran_express": false,
+  "months_in_operation": 18,
+  "limited_special_purpose": false,
+  "loans": [],
+  "project": {
+    "project_cost": "1000000",
+    "admin_costs": "20000",
+    "tpl_amount": "400000",
+    "borrower_contribution": "100000",
+    "net_debenture": "400000",
+    "debenture_term": 20,
+    "closing_costs": "2500",
+    "manufacturer_or_energy": false,
+    "refinance_no_expansion": false,
+    "stated_gross_debenture": "360065",
+    "stated_balance_to_borrower": "931"
+  },
+  "settings": {
+    "gross_round": "next_thousand",
+    "waiver_short_term": true,
+    "refi_no_expansion_waiver": "all_three",
+    "food_supply_prefixes": [
+      "111",
+      "112",
+      "4244",
+      "4245",
+      "445"
+    ]
+  }
+}
